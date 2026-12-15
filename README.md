@@ -1,58 +1,136 @@
-<h1 align="center">Hi 👋, I'm V G Likhith Gowda</h1>
-<h3 align="center">AI Engineer | ML Researcher | Full-Stack Developer</h3>
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=likhithgowdavg&label=Profile%20views&color=0e75b6&style=flat" alt="likhithgowdavg" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=V%20G%20Likhith%20Gowda&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%7C%20Software%20Developer%20%7C%20Author&descAlignY=56&descSize=16" />
 </p>
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=likhithgowdavg" alt="likhithgowdavg" />
+<p align="center">
+  <a href="https://github.com/likhithgowdavg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2C9CDB&center=true&vCenter=true&width=700&lines=Software+Developer+%40+Snipe+Tech+Pvt.+Ltd.;Machine+Learning+%7C+Deep+Learning+%7C+NLP;Computer+Vision+%26+LLM+Applications;Author+of+Engineering+Visual+Intelligence;Building+RepoSentrix+%E2%80%94+repo+security+scanner" alt="Typing SVG" />
   </a>
 </p>
 
-- 🔭 I’m currently working on **AI Interview Platform** – an AI-based system for automated hiring and real-time evaluation  
-- 🌱 I’m currently learning **Next.js, OpenAI APIs, HuggingFace Transformers, MLOps, and Kubernetes**  
-- 👯 I’m looking to collaborate on  
-  - **AI solutions for healthcare**  
-  - **NLP tools for productivity**  
-  - **Full-stack ML-integrated web applications**  
-- 🤝 I’m looking for help with  
-  - **Scaling ML models for production**  
-  - **Integrating LLMs into real-world products**  
-- 👨‍💻 All of my projects are available at [my portfolio](https://my-portfolio-kappa-two-29.vercel.app/)  
-- 📝 I regularly write articles on **Coming soon...**  
-- 💬 Ask me about **React, Python, PyTorch, Computer Vision, NLP, and AI Research**  
-- 📫 How to reach me: **likhithgowdavg@gmail.com**  
-- 📄 Know about my experiences: [My Resume](https://drive.google.com/file/d/1BPxuQIfDgGnrHH5q9V76_kVVu92-1gGa/view?usp=sharing)  
-- ⚡ Fun fact: **I built a kidney stone detection system using a CNN-SVM hybrid model that achieved over 93% accuracy!**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/vglikhithgowda" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="vglikhithgowda" height="30" width="40" />
-  </a>
+<p align="center">
+  <a href="https://vglikhith.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/vglikhithgowda"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:likhithgowdavg@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://orcid.org/0009-0002-6322-8080"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=likhithgowdavg&style=for-the-badge&color=2c5364&label=Profile+Views" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/></a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/></a>
-  <a href="https://pytorch.org/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/></a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/></a>
-  <a href="https://huggingface.co/" target="_blank" rel="noreferrer"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="huggingface" width="40" height="40"/></a>
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/></a>
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
-  <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://cdn.worldvectorlogo.com/logos/fastapi-1.svg" alt="fastapi" width="40" height="40"/></a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/></a>
-  <a href="https://kubernetes.io" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/></a>
+---
+
+### 👨‍💻 About Me
+
+```python
+class LikhithGowda:
+    role        = "Software Developer @ Snipe Tech Pvt. Ltd."
+    location    = "Bengaluru, Karnataka, India"
+    education   = {
+        "M.Tech (AI)": "REVA University, 2026–28 (ongoing)",
+        "B.E. (CSE)":  "Cauvery Institute of Technology, VTU — CGPA 9.14",
+    }
+    focus       = ["Deep Learning", "Computer Vision", "NLP & LLMs", "Full-Stack AI Apps"]
+    publications = 5
+    books       = ["Engineering Visual Intelligence (Author)",
+                   "Engineering Cognitive Intelligence (Co-author)"]
+    currently   = "Shipping AI products and doing research in medical & vision AI"
+```
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,vite,fastapi&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv,postgres,mongodb&perline=8" /><br/>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,githubactions,git,linux,vscode&perline=8" />
 </p>
 
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=likhithgowdavg&show_icons=true&locale=en&layout=compact" alt="likhithgowdavg" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" />
+  <img src="https://img.shields.io/badge/OpenAI%20API-412991?style=flat-square&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/XGBoost-1E90FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" />
+  <img src="https://img.shields.io/badge/YOLOv5-00FFFF?style=flat-square" />
+  <img src="https://img.shields.io/badge/Linode-00A95C?style=flat-square&logo=linode&logoColor=white" />
 </p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=likhithgowdavg&show_icons=true&locale=en" alt="likhithgowdavg" /></p>
+---
+
+### 🚀 Featured Projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| 🔐 **[RepoSentrix](https://marketplace.visualstudio.com/items?itemName=reposentrix.reposentrix)** | Scans repositories for exposed API keys, tokens, secrets and insecure configs with file + line locations. Published as a **VS Code extension** and **PyPI package** with CI/CD releases. [Source code](https://github.com/likhithgowdavg/reposentrix) | Python · VS Code API · GitHub Actions |
+| 🎥 **[AI Vision Hire](https://aivisionhire.com/)** | AI interview platform: resume analysis, candidate screening, ranking and interview assessment. | FastAPI · React · LLMs |
+| 🎓 **[Campusora](https://campusora.in/)** | Digital ecosystem connecting students, institutions and industry opportunities. | React · FastAPI · PostgreSQL |
+| 📚 **[InnoHub Journals](https://innohubjournals.com/)** | Journal platform for article submission, peer review and publication workflows. | Full-stack |
+| 🧪 **[InnoHub Research Management](https://a2zims.com/)** | Manages research projects, publications and academic records with dashboards. | Full-stack |
+| 💼 **[SnipeHR Services](https://snipehrservices.com/)** | Recruitment platform for candidates, employers and hiring pipelines. | Full-stack |
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=reposentrix.reposentrix"><img src="https://img.shields.io/visual-studio-marketplace/v/reposentrix.reposentrix?style=for-the-badge&logo=visualstudiocode&label=RepoSentrix&color=007ACC" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=reposentrix.reposentrix"><img src="https://img.shields.io/visual-studio-marketplace/i/reposentrix.reposentrix?style=for-the-badge&label=Installs&color=2c5364" /></a>
+</p>
+
+---
+
+### 📄 Research & Publications
+
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=h-gzGlIAAAAJ&hl=en)
+
+- 📝 *An Ensemble-Based End-to-End Framework for Automated Resume Screening Using ML and Service-Oriented Architecture* (2025)
+- 🩺 *Advancing Kidney Stone Detection with a Robust CNN-SVM Architecture* (2025)
+- 🎬 *Unified Multimodal Summarisation: Bridging Text, Video and Documents for Rich Content Synthesis* (2025)
+- 💬 *Experience-Aware Question Generation: Adaptive Interview Question Generation* (2025)
+- ❤️ *Enhanced Multi-Disease Risk Assessment Using Ensemble Learning on UCI Clinical Datasets* (2025)
+
+### 📘 Books
+
+- **[Engineering Visual Intelligence](https://a.co/d/0dtCBtzS)**: Image Processing and Computer Vision from Classical Foundations to Deep Learning *(Author, 2026, ISBN 978-93-3459-151-4)*
+- **Engineering Cognitive Intelligence**: From Foundations to Frontier, A Complete Guide to Modern AI *(Co-author, SNIPE Publications, 2026, ISBN 978-81-182015-0-2)*
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=likhithgowdavg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithgowdavg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=likhithgowdavg&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=likhithgowdavg&theme=tokyo-night&hide_border=true&area=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=likhithgowdavg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/likhithgowdavg/likhithgowdavg/output/github-snake-dark.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/likhithgowdavg/likhithgowdavg/output/github-snake.svg" />
+  </picture>
+</p>
+
+---
+
+### 🏅 Certifications
+
+- ☁️ Cloud-Native Application Development with IBM Cloud and Kubernetes (IBM)
+- ⚙️ AI-DevOps Engineer Certification (Rooman Technologies)
+- 📈 Python, SQL, Data Analytics, Data Engineering & Data Science (UPL)
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" />
+</p>
