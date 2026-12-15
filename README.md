@@ -67,10 +67,6 @@ class LikhithGowda:
 | 🧪 **[InnoHub Research Management](https://a2zims.com/)** | Manages research projects, publications and academic records with dashboards. | Full-stack |
 | 💼 **[SnipeHR Services](https://snipehrservices.com/)** | Recruitment platform for candidates, employers and hiring pipelines. | Full-stack |
 
-<p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=reposentrix.reposentrix"><img src="https://img.shields.io/visual-studio-marketplace/v/reposentrix.reposentrix?style=for-the-badge&logo=visualstudiocode&label=RepoSentrix&color=007ACC" /></a>
-  <a href="https://marketplace.visualstudio.com/items?itemName=reposentrix.reposentrix"><img src="https://img.shields.io/visual-studio-marketplace/i/reposentrix.reposentrix?style=for-the-badge&label=Installs&color=2c5364" /></a>
-</p>
 
 ---
 
@@ -94,20 +90,12 @@ class LikhithGowda:
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=likhithgowdavg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=likhithgowdavg&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=likhithgowdavg&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=likhithgowdavg&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=likhithgowdavg&theme=tokyo-night&hide_border=true&area=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=likhithgowdavg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1" />
 </p>
 
 ---
